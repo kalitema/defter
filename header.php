@@ -22,6 +22,7 @@
 	<div class="defter-wrap header-inner">
 		<?php defter_site_branding(); ?>
 		<nav id="site-navigation" class="main-navigation" aria-label="<?php esc_attr_e( 'Primary menu', 'defter' ); ?>">
+			<div class="nav-search"><?php get_search_form(); ?></div>
 			<?php
 			wp_nav_menu(
 				array(
