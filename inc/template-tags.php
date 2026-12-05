@@ -100,6 +100,12 @@ function defter_breadcrumbs() {
 			$items[] = '<a href="' . esc_url( get_permalink( $ancestor ) ) . '">' . esc_html( get_the_title( $ancestor ) ) . '</a>';
 		}
 	}
+	if ( is_singular() && '' !== get_the_title() ) {
+		$items[] = '<span aria-current="page">' . esc_html( wp_strip_all_tags( get_the_title() ) ) . '</span>';
+	}
+	if ( count( $items ) < 2 ) {
+		return;
+	}
 	echo '<nav class="defter-breadcrumbs" aria-label="' . esc_attr__( 'Breadcrumbs', 'defter' ) . '"><ol><li>' . implode( '</li><li>', $items ) . '</li></ol></nav>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped above
 }
 

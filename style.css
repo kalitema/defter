@@ -4,7 +4,7 @@ Theme URI: https://kalitema.com/defter/
 Author: kalitema
 Author URI: https://kalitema.com/
 Description: A fast, reader-friendly blog theme made for people who earn from their content. Ad slots with reserved height so the page never jumps while ads load (better Core Web Vitals), dark mode that follows the visitor's device, four colour palettes plus any accent colour, three post list layouts, reading time, a reading line, author box and related posts. No jQuery, no external requests: fonts are bundled. Turkish-first, translation ready, works with Rank Math and Yoast SEO breadcrumbs.
-Version: 1.0.0
+Version: 1.0.1
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -437,6 +437,17 @@ h6 {
 	max-width: 960px;
 	margin: 0 auto;
 }
+/* Full-width views: keep the 720px reading column centered in the 960px sheet. */
+.defter-sidebar-none .entry-header,
+.defter-sidebar-none .entry-content,
+.defter-sidebar-none .entry-footer,
+.defter-sidebar-none .defter-author,
+.defter-sidebar-none .defter-sheet-note,
+.defter-sidebar-none .post-navigation,
+.defter-sidebar-none .comments-area,
+.defter-sidebar-none .page-links {
+	margin-inline: auto;
+}
 .page-header {
 	margin-bottom: 32px;
 	padding-bottom: 20px;
@@ -623,6 +634,15 @@ h6 {
 }
 .defter-breadcrumbs a {
 	color: inherit;
+}
+.defter-breadcrumbs [aria-current] {
+	display: inline-block;
+	max-width: 32ch;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	vertical-align: bottom;
+	color: var(--defter-ink);
 }
 
 /* ---------- Single ---------- */
@@ -966,7 +986,8 @@ h6 {
 	}
 	.defter-author {
 		grid-template-columns: minmax(0, 1fr);
-		gap: 0;
+		/* 72px avatar + 24px = three 32px notebook lines, so the text stays on the rules. */
+		gap: 24px;
 		--defter-margin-x: -10px;
 	}
 }
@@ -1180,6 +1201,41 @@ h6 {
 	margin-left: 56px;
 	font-size: 14px;
 	font-weight: 600;
+}
+.defter-no-avatars .comment-metadata,
+.defter-no-avatars .comment-content,
+.defter-no-avatars .reply {
+	margin-left: 0;
+}
+.comment-navigation {
+	margin: 24px 0;
+}
+.comment-navigation .nav-links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 12px;
+}
+.comment-navigation .nav-next {
+	margin-left: auto;
+}
+.comment-navigation a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 16px;
+	border: 1px solid var(--defter-rule);
+	border-radius: var(--defter-radius);
+	background: var(--defter-surface);
+	color: var(--defter-ink);
+	font-size: 15px;
+	font-weight: 600;
+	text-decoration: none;
+}
+.comment-navigation a:hover,
+.comment-navigation a:focus-visible {
+	border-color: var(--defter-accent);
+	color: var(--defter-accent);
 }
 .bypostauthor > .comment-body .comment-author b::after {
 	content: "\2713";

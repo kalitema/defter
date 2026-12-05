@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'DEFTER_VERSION', '1.0.0' );
+define( 'DEFTER_VERSION', wp_get_theme( get_template() )->get( 'Version' ) );
 define( 'DEFTER_DIR', get_template_directory() );
 define( 'DEFTER_URI', get_template_directory_uri() );
 

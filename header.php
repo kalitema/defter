@@ -21,6 +21,7 @@
 <header class="site-header">
 	<div class="defter-wrap header-inner">
 		<?php defter_site_branding(); ?>
+		<?php if ( has_nav_menu( 'primary' ) ) : ?>
 		<nav id="site-navigation" class="main-navigation" aria-label="<?php esc_attr_e( 'Primary menu', 'defter' ); ?>">
 			<div class="nav-search"><?php get_search_form(); ?></div>
 			<?php
@@ -35,6 +36,7 @@
 			);
 			?>
 		</nav>
+		<?php endif; ?>
 		<div class="header-tools">
 			<button type="button" class="defter-tool search-toggle" aria-expanded="false" aria-controls="defter-search">
 				<?php echo defter_icon( 'search' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG ?>

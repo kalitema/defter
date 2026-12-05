@@ -6,23 +6,67 @@
 	var root = document.documentElement;
 	var text = window.defterText || {};
 
-	function toggle(button, target, openLabel, closeLabel) {
+	var menuButton = document.querySelector('.menu-toggle');
+	var menu = document.getElementById('site-navigation');
+	var searchButton = document.querySelector('.search-toggle');
+	var search = document.getElementById('defter-search');
+
+	function isOpen(target) {
+		if (!target) {
+			return false;
+		}
+		return target.id === 'defter-search' ? !target.hidden : target.classList.contains('is-open');
+	}
+
+	function setOpen(button, target, open, openLabel, closeLabel) {
 		if (!button || !target) {
 			return;
 		}
-		button.addEventListener('click', function () {
-			var open = button.getAttribute('aria-expanded') !== 'true';
-			button.setAttribute('aria-expanded', String(open));
-			if (openLabel) {
-				button.setAttribute('aria-label', open ? closeLabel : openLabel);
-			}
-			if (target.hasAttribute('hidden') || target.id === 'defter-search') {
-				target.hidden = !open;
-			} else {
-				target.classList.toggle('is-open', open);
-			}
+		button.setAttribute('aria-expanded', String(open));
+		if (openLabel) {
+			button.setAttribute('aria-label', open ? closeLabel : openLabel);
+		}
+		if (target.id === 'defter-search') {
+			target.hidden = !open;
+		} else {
+			target.classList.toggle('is-open', open);
+		}
+	}
+
+	function setMenu(open) {
+		setOpen(menuButton, menu, open, text.menuOpen, text.menuClose);
+	}
+
+	function setSearch(open) {
+		setOpen(searchButton, search, open);
+	}
+
+	if (menuButton && menu) {
+		menuButton.addEventListener('click', function () {
+			var open = !isOpen(menu);
 			if (open) {
-				var field = target.querySelector('input[type="search"]');
+				setSearch(false);
+			}
+			setMenu(open);
+			// Focus the first menu link, not the search field: on phones that would pop up the keyboard.
+			if (open) {
+				var link = menu.querySelector('.menu a, ul a');
+				if (link) {
+					link.focus();
+				}
+			}
+		});
+	}
+
+	if (searchButton && search) {
+		searchButton.addEventListener('click', function () {
+			var open = !isOpen(search);
+			if (open) {
+				setMenu(false);
+			}
+			setSearch(open);
+			if (open) {
+				var field = search.querySelector('input[type="search"]');
 				if (field) {
 					field.focus();
 				}
@@ -30,19 +74,16 @@
 		});
 	}
 
-	toggle(document.querySelector('.menu-toggle'), document.getElementById('site-navigation'), text.menuOpen, text.menuClose);
-	toggle(document.querySelector('.search-toggle'), document.getElementById('defter-search'));
-
 	document.addEventListener('keydown', function (e) {
 		if (e.key !== 'Escape') {
 			return;
 		}
-		var search = document.getElementById('defter-search');
-		var button = document.querySelector('.search-toggle');
-		if (search && !search.hidden) {
-			search.hidden = true;
-			button.setAttribute('aria-expanded', 'false');
-			button.focus();
+		if (isOpen(search)) {
+			setSearch(false);
+			searchButton.focus();
+		} else if (isOpen(menu) && menuButton) {
+			setMenu(false);
+			menuButton.focus();
 		}
 	});
 

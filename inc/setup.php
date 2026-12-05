@@ -202,6 +202,9 @@ function defter_body_classes( $classes ) {
 	if ( get_theme_mod( 'defter_sticky_sidebar', true ) ) {
 		$classes[] = 'defter-sticky-sidebar';
 	}
+	if ( ! get_option( 'show_avatars' ) ) {
+		$classes[] = 'defter-no-avatars';
+	}
 	return $classes;
 }
 add_filter( 'body_class', 'defter_body_classes' );
