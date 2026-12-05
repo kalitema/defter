@@ -1,0 +1,665 @@
+# Copyright (C) 2026 kalitema
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Defter 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/defter\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-05T08:08:26+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: defter\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/blocks.php:21
+msgid "Defter"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://kalitema.com/defter/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A fast, reader-friendly blog theme made for people who earn from their content. Ad slots with reserved height so the page never jumps while ads load (better Core Web Vitals), dark mode that follows the visitor's device, four colour palettes plus any accent colour, three post list layouts, reading time, a reading line, author box and related posts. No jQuery, no external requests: fonts are bundled. Turkish-first, translation ready, works with Rank Math and Yoast SEO breadcrumbs."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "kalitema"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://kalitema.com/"
+msgstr ""
+
+#: 404.php:14
+msgid "This page is not in the notebook"
+msgstr ""
+
+#: 404.php:15
+msgid "The address may be mistyped or the post may have moved. Search for it or start from the home page."
+msgstr ""
+
+#: 404.php:17
+msgid "Go to the home page"
+msgstr ""
+
+#. translators: %s: number of comments
+#: comments.php:18
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:34
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php:29
+#: inc/setup.php:43
+msgid "Footer menu"
+msgstr ""
+
+#: footer.php:39
+#: inc/setup.php:44
+msgid "Social links"
+msgstr ""
+
+#: header.php:17
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:24
+#: inc/setup.php:42
+msgid "Primary menu"
+msgstr ""
+
+#: header.php:40
+#: searchform.php:13
+msgid "Search"
+msgstr ""
+
+#: header.php:43
+#: inc/setup.php:161
+msgid "Switch to dark mode"
+msgstr ""
+
+#: header.php:48
+#: inc/setup.php:159
+msgid "Open menu"
+msgstr ""
+
+#: inc/admin-info.php:14
+#: inc/admin-info.php:41
+msgid "Defter guide"
+msgstr ""
+
+#: inc/admin-info.php:33
+msgid "Logo and site title"
+msgstr ""
+
+#: inc/admin-info.php:33
+msgid "Upload a logo or keep the site title as text."
+msgstr ""
+
+#: inc/admin-info.php:34
+#: inc/customizer.php:46
+msgid "Colours and dark mode"
+msgstr ""
+
+#: inc/admin-info.php:34
+msgid "Pick one of four palettes or any accent colour. Choose whether the site follows the visitor's device or starts light or dark."
+msgstr ""
+
+#: inc/admin-info.php:35
+#: inc/customizer.php:47
+msgid "Layout and fonts"
+msgstr ""
+
+#: inc/admin-info.php:35
+msgid "List, grid or magazine post lists; sidebar right, left or off; plain or serif headings."
+msgstr ""
+
+#: inc/admin-info.php:36
+msgid "Menus"
+msgstr ""
+
+#: inc/admin-info.php:36
+msgid "Primary menu in the header, footer menu, and a social links menu: add your profile addresses as custom links and the icons appear by themselves."
+msgstr ""
+
+#: inc/admin-info.php:37
+msgid "Ads"
+msgstr ""
+
+#: inc/admin-info.php:37
+msgid "Paste ad code into the \"Ad:\" widget areas with a Custom HTML widget, then set each slot's reserved height so the page does not jump while ads load."
+msgstr ""
+
+#: inc/admin-info.php:42
+msgid "Five steps to a finished blog. Each link opens the right screen."
+msgstr ""
+
+#: inc/admin-info.php:49
+msgid "Open"
+msgstr ""
+
+#: inc/admin-info.php:54
+msgid "Recommended plugins"
+msgstr ""
+
+#: inc/admin-info.php:55
+msgid "Defter leaves SEO, analytics and forms to plugins. Rank Math or Yoast SEO adds structured data and breadcrumbs that Defter shows; Site Kit by Google connects Search Console and Analytics."
+msgstr ""
+
+#: inc/admin-info.php:56
+msgid "Building sites for local businesses?"
+msgstr ""
+
+#: inc/admin-info.php:58
+msgid "Defter is made by kalitema, which also makes Turkish themes for barbers, hair and beauty salons, restaurants, clinics, estate agents, removal firms and more: each with live demos, WhatsApp buttons and KVKK cookie consent built in."
+msgstr ""
+
+#: inc/admin-info.php:59
+msgid "See the themes on kalitema.com"
+msgstr ""
+
+#: inc/blocks.php:18
+msgid "Notebook sheet"
+msgstr ""
+
+#: inc/blocks.php:25
+msgid "Summary box"
+msgstr ""
+
+#: inc/blocks.php:26
+msgid "A lined box with a heading and a short list: the key points of a post."
+msgstr ""
+
+#: inc/blocks.php:28
+msgid "In short"
+msgstr ""
+
+#: inc/blocks.php:28
+msgid "First key point"
+msgstr ""
+
+#: inc/blocks.php:28
+msgid "Second key point"
+msgstr ""
+
+#: inc/blocks.php:28
+msgid "Third key point"
+msgstr ""
+
+#: inc/colors.php:18
+msgid "Ink blue"
+msgstr ""
+
+#: inc/colors.php:19
+msgid "Emerald"
+msgstr ""
+
+#: inc/colors.php:20
+msgid "Plum"
+msgstr ""
+
+#: inc/colors.php:21
+msgid "Graphite"
+msgstr ""
+
+#: inc/customizer.php:41
+msgid "Defter settings"
+msgstr ""
+
+#: inc/customizer.php:48
+msgid "Post details"
+msgstr ""
+
+#: inc/customizer.php:49
+msgid "Ad slots"
+msgstr ""
+
+#: inc/customizer.php:50
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:67
+msgid "Palette"
+msgstr ""
+
+#: inc/customizer.php:70
+msgid "Default colour scheme"
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "Follow the visitor's device"
+msgstr ""
+
+#: inc/customizer.php:74
+msgid "Light"
+msgstr ""
+
+#: inc/customizer.php:75
+msgid "Dark"
+msgstr ""
+
+#: inc/customizer.php:80
+msgid "Header"
+msgstr ""
+
+#: inc/customizer.php:83
+msgid "Logo left, menu right"
+msgstr ""
+
+#: inc/customizer.php:84
+msgid "Logo centred, menu below"
+msgstr ""
+
+#: inc/customizer.php:89
+msgid "Post list"
+msgstr ""
+
+#: inc/customizer.php:92
+msgid "List: image beside the text"
+msgstr ""
+
+#: inc/customizer.php:93
+msgid "Grid: cards in two columns"
+msgstr ""
+
+#: inc/customizer.php:94
+msgid "Magazine: one large post, then a grid"
+msgstr ""
+
+#: inc/customizer.php:99
+#: inc/setup.php:72
+#: sidebar.php:12
+msgid "Sidebar"
+msgstr ""
+
+#: inc/customizer.php:102
+msgid "Right"
+msgstr ""
+
+#: inc/customizer.php:103
+msgid "Left"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "No sidebar"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "Fonts"
+msgstr ""
+
+#: inc/customizer.php:112
+msgid "Plain: Open Sans everywhere"
+msgstr ""
+
+#: inc/customizer.php:113
+msgid "Classic: serif headings (Source Serif)"
+msgstr ""
+
+#: inc/customizer.php:118
+msgid "Ad between posts: after every"
+msgstr ""
+
+#: inc/customizer.php:121
+msgid "2 posts"
+msgstr ""
+
+#: inc/customizer.php:122
+msgid "3 posts"
+msgstr ""
+
+#: inc/customizer.php:123
+msgid "4 posts"
+msgstr ""
+
+#: inc/customizer.php:124
+msgid "6 posts"
+msgstr ""
+
+#: inc/customizer.php:159
+msgid "Custom accent colour"
+msgstr ""
+
+#: inc/customizer.php:160
+msgid "Overrides the palette. Very light or very dark colours are adjusted so links stay readable."
+msgstr ""
+
+#: inc/customizer.php:167
+msgid "Show the light/dark switch in the header"
+msgstr ""
+
+#: inc/customizer.php:168
+msgid "Keep the sidebar in view while scrolling"
+msgstr ""
+
+#: inc/customizer.php:169
+msgid "Reading time"
+msgstr ""
+
+#: inc/customizer.php:170
+msgid "Show \"Updated\" date when a post was edited later"
+msgstr ""
+
+#: inc/customizer.php:171
+msgid "Reading progress line"
+msgstr ""
+
+#: inc/customizer.php:172
+msgid "Author box"
+msgstr ""
+
+#: inc/customizer.php:173
+msgid "Related posts (same category)"
+msgstr ""
+
+#: inc/customizer.php:174
+msgid "Breadcrumbs (uses Rank Math or Yoast SEO when active)"
+msgstr ""
+
+#: inc/customizer.php:175
+msgid "Show a small \"Advertisement\" label above ads"
+msgstr ""
+
+#: inc/customizer.php:176
+msgid "Show the theme credit link"
+msgstr ""
+
+#: inc/customizer.php:197
+msgid "None (collapses when empty)"
+msgstr ""
+
+#: inc/customizer.php:198
+msgid "90 px (banner)"
+msgstr ""
+
+#: inc/customizer.php:199
+msgid "250 px (rectangle)"
+msgstr ""
+
+#: inc/customizer.php:200
+msgid "280 px (large rectangle)"
+msgstr ""
+
+#: inc/customizer.php:201
+msgid "600 px (tall sidebar)"
+msgstr ""
+
+#: inc/customizer.php:212
+msgid "Put ad code into the \"Ad:\" widget areas (Appearance > Widgets, Custom HTML widget). Reserve the height your ad usually has: the space is kept while the ad loads, so the text does not jump (better Core Web Vitals)."
+msgstr ""
+
+#. translators: %s: ad slot name
+#: inc/customizer.php:228
+#, php-format
+msgid "Reserved height: %s"
+msgstr ""
+
+#: inc/setup.php:74
+msgid "Shown next to posts and archives."
+msgstr ""
+
+#. translators: %d: footer column number
+#: inc/setup.php:97
+#, php-format
+msgid "Footer column %d"
+msgstr ""
+
+#: inc/setup.php:114
+msgid "Ad: below header"
+msgstr ""
+
+#: inc/setup.php:115
+msgid "Full width, below the header on every page. Paste your ad code into a Custom HTML widget."
+msgstr ""
+
+#: inc/setup.php:118
+msgid "Ad: before post content"
+msgstr ""
+
+#: inc/setup.php:119
+msgid "Between the featured image and the first paragraph of a post."
+msgstr ""
+
+#: inc/setup.php:122
+msgid "Ad: after post content"
+msgstr ""
+
+#: inc/setup.php:123
+msgid "After the post text, before the author box."
+msgstr ""
+
+#: inc/setup.php:126
+msgid "Ad: between posts in lists"
+msgstr ""
+
+#: inc/setup.php:127
+msgid "Inside the post list on the blog, category and search pages. Frequency is set in the Customizer."
+msgstr ""
+
+#: inc/setup.php:130
+msgid "Ad: sticky sidebar"
+msgstr ""
+
+#: inc/setup.php:131
+msgid "At the bottom of the sidebar; stays in view while scrolling on wide screens."
+msgstr ""
+
+#: inc/setup.php:160
+msgid "Close menu"
+msgstr ""
+
+#: inc/setup.php:162
+msgid "Switch to light mode"
+msgstr ""
+
+#. translators: %s: date
+#: inc/template-tags.php:37
+#, php-format
+msgid "Updated %s"
+msgstr ""
+
+#. translators: %d: minutes
+#: inc/template-tags.php:44
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/template-tags.php:83
+#: inc/template-tags.php:89
+#: inc/template-tags.php:103
+msgid "Breadcrumbs"
+msgstr ""
+
+#: inc/template-tags.php:92
+msgid "Home"
+msgstr ""
+
+#: inc/template-tags.php:118
+msgid "Advertisement"
+msgstr ""
+
+#: inc/template-tags.php:134
+msgid "Posts"
+msgstr ""
+
+#. translators: 1: current page, 2: total pages
+#: inc/template-tags.php:135
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: inc/template-tags.php:140
+msgid "Previous page"
+msgstr ""
+
+#: inc/template-tags.php:141
+msgid "Next page"
+msgstr ""
+
+#. translators: 1: theme name with link, 2: WordPress link
+#: inc/template-tags.php:175
+#, php-format
+msgid "%1$s theme, powered by %2$s"
+msgstr ""
+
+#: inc/template-tags.php:177
+msgid "https://wordpress.org/"
+msgstr ""
+
+#. translators: %s: search query
+#: index.php:20
+#, php-format
+msgid "Search results for \"%s\""
+msgstr ""
+
+#: page.php:27
+#: template-parts/single.php:28
+msgid "Pages:"
+msgstr ""
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:12
+msgid "Search posts"
+msgstr ""
+
+#: template-parts/author.php:11
+msgid "About the author"
+msgstr ""
+
+#. translators: %s: author name
+#: template-parts/author.php:23
+#, php-format
+msgid "All posts by %s"
+msgstr ""
+
+#: template-parts/card.php:25
+msgid "Featured"
+msgstr ""
+
+#: template-parts/none.php:10
+msgid "Nothing here yet"
+msgstr ""
+
+#: template-parts/none.php:12
+msgid "No posts match your search. Try fewer or different words."
+msgstr ""
+
+#. translators: %s: link to the new post screen
+#: template-parts/none.php:19
+#, php-format
+msgid "Write your first post: %s"
+msgstr ""
+
+#: template-parts/none.php:20
+msgid "New post"
+msgstr ""
+
+#: template-parts/none.php:25
+msgid "This page has no posts. Search might help."
+msgstr ""
+
+#: template-parts/related.php:26
+msgid "More to read"
+msgstr ""
+
+#: template-parts/single.php:34
+msgid "Tags"
+msgstr ""
+
+#: template-parts/single.php:42
+msgid "Previous post"
+msgstr ""
+
+#: template-parts/single.php:43
+msgid "Next post"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rule"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Emerald"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Plum"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Margin red"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Open Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Source Serif 4"
+msgstr ""

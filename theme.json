@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.4/theme.json",
+	"version": 2,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "720px",
+			"wideSize": "1080px"
+		},
+		"color": {
+			"palette": [
+				{ "slug": "ink", "color": "#18202c", "name": "Ink" },
+				{ "slug": "muted", "color": "#586273", "name": "Muted" },
+				{ "slug": "paper", "color": "#fbfbf9", "name": "Paper" },
+				{ "slug": "rule", "color": "#e3e6eb", "name": "Rule" },
+				{ "slug": "blue", "color": "#2148c0", "name": "Ink blue" },
+				{ "slug": "emerald", "color": "#13795b", "name": "Emerald" },
+				{ "slug": "plum", "color": "#7a3e9d", "name": "Plum" },
+				{ "slug": "margin", "color": "#dd6259", "name": "Margin red" }
+			]
+		},
+		"typography": {
+			"fontSizes": [
+				{ "slug": "small", "size": "15px", "name": "Small" },
+				{ "slug": "medium", "size": "18px", "name": "Medium" },
+				{ "slug": "large", "size": "22px", "name": "Large" },
+				{ "slug": "x-large", "size": "28px", "name": "Extra large" }
+			],
+			"fontFamilies": [
+				{ "slug": "sans", "name": "Open Sans", "fontFamily": "\"Open Sans\", system-ui, sans-serif" },
+				{ "slug": "serif", "name": "Source Serif 4", "fontFamily": "\"Source Serif 4\", Georgia, serif" }
+			]
+		}
+	}
+}

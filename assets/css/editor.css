@@ -1,0 +1,25 @@
+/* Block editor: same fonts and reading width as the front end. */
+body {
+	font: 400 18px/1.75 "Open Sans", system-ui, sans-serif;
+	color: #18202c;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.editor-post-title__input {
+	font-family: "Open Sans", system-ui, sans-serif;
+	font-weight: 700;
+	line-height: 1.25;
+	letter-spacing: -0.01em;
+}
+a {
+	color: #2148c0;
+}
+blockquote,
+.wp-block-quote {
+	border-left: 3px solid #2148c0;
+	padding-left: 22px;
+}

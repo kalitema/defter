@@ -1,0 +1,482 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Defter 1.0.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: defter\n"
+
+#. Theme Name of the theme
+msgid "Defter"
+msgstr "Defter"
+
+#. Description of the theme
+msgid "A fast, reader-friendly blog theme made for people who earn from their content. Ad slots with reserved height so the page never jumps while ads load (better Core Web Vitals), dark mode that follows the visitor's device, four colour palettes plus any accent colour, three post list layouts, reading time, a reading line, author box and related posts. No jQuery, no external requests: fonts are bundled. Turkish-first, translation ready, works with Rank Math and Yoast SEO breadcrumbs."
+msgstr "İçeriğinden kazanan yazarlar için hızlı ve okur dostu bir blog teması. Yüksekliği ayrılmış reklam alanları sayesinde reklam yüklenirken sayfa kaymaz (daha iyi Core Web Vitals). Ziyaretçinin cihazına uyan koyu mod, dört renk paleti ve istediğiniz vurgu rengi, üç yazı listesi düzeni, okuma süresi, okuma çizgisi, yazar kutusu ve ilgili yazılar. jQuery yok, dış istek yok: yazı tipleri temanın içinde. Türkçe öncelikli, çeviriye hazır, Rank Math ve Yoast SEO içerik yoluyla uyumlu."
+
+#. Author of the theme
+msgid "kalitema"
+msgstr "kalitema"
+
+#. Author URI of the theme
+msgid "https://kalitema.com/"
+msgstr "https://kalitema.com/"
+
+msgid "This page is not in the notebook"
+msgstr "Bu sayfa defterde yok"
+
+msgid "The address may be mistyped or the post may have moved. Search for it or start from the home page."
+msgstr "Adres yanlış yazılmış ya da yazı taşınmış olabilir. Arayarak bulun ya da ana sayfadan başlayın."
+
+msgid "Go to the home page"
+msgstr "Ana sayfaya git"
+
+#. translators: %s: number of comments
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s yorum"
+msgstr[1] "%s yorum"
+
+msgid "Comments are closed."
+msgstr "Yorumlar kapalı."
+
+msgid "Footer menu"
+msgstr "Altbilgi menüsü"
+
+msgid "Social links"
+msgstr "Sosyal bağlantılar"
+
+msgid "Skip to content"
+msgstr "İçeriğe geç"
+
+msgid "Primary menu"
+msgstr "Ana menü"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Switch to dark mode"
+msgstr "Koyu moda geç"
+
+msgid "Open menu"
+msgstr "Menüyü aç"
+
+msgid "Defter guide"
+msgstr "Defter rehberi"
+
+msgid "Logo and site title"
+msgstr "Logo ve site başlığı"
+
+msgid "Upload a logo or keep the site title as text."
+msgstr "Logo yükleyin ya da site başlığını yazı olarak bırakın."
+
+msgid "Colours and dark mode"
+msgstr "Renkler ve koyu mod"
+
+msgid "Pick one of four palettes or any accent colour. Choose whether the site follows the visitor's device or starts light or dark."
+msgstr "Dört paletten birini ya da istediğiniz vurgu rengini seçin. Sitenin ziyaretçinin cihazına uyacağını ya da açık veya koyu başlayacağını belirleyin."
+
+msgid "Layout and fonts"
+msgstr "Düzen ve yazı tipleri"
+
+msgid "List, grid or magazine post lists; sidebar right, left or off; plain or serif headings."
+msgstr "Liste, ızgara ya da dergi düzeninde yazı listeleri; kenar çubuğu sağda, solda ya da kapalı; sade ya da tırnaklı başlıklar."
+
+msgid "Menus"
+msgstr "Menüler"
+
+msgid "Primary menu in the header, footer menu, and a social links menu: add your profile addresses as custom links and the icons appear by themselves."
+msgstr "Üstte ana menü, altbilgi menüsü ve sosyal bağlantılar menüsü: profil adreslerinizi özel bağlantı olarak ekleyin, ikonlar kendiliğinden gelir."
+
+msgid "Ads"
+msgstr "Reklamlar"
+
+msgid "Paste ad code into the \"Ad:\" widget areas with a Custom HTML widget, then set each slot's reserved height so the page does not jump while ads load."
+msgstr "Reklam kodunu Özel HTML bileşeniyle \"Reklam:\" bileşen alanlarına yapıştırın, sonra her alanın ayrılmış yüksekliğini seçin: reklam yüklenirken sayfa kaymaz."
+
+msgid "Five steps to a finished blog. Each link opens the right screen."
+msgstr "Beş adımda hazır bir blog. Her bağlantı ilgili ekranı açar."
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Recommended plugins"
+msgstr "Önerilen eklentiler"
+
+msgid "Defter leaves SEO, analytics and forms to plugins. Rank Math or Yoast SEO adds structured data and breadcrumbs that Defter shows; Site Kit by Google connects Search Console and Analytics."
+msgstr "Defter; SEO, analiz ve formları eklentilere bırakır. Rank Math ya da Yoast SEO yapısal veri ve Defter'in gösterdiği içerik yolunu ekler; Google'ın Site Kit eklentisi Search Console ve Analytics'i bağlar."
+
+msgid "Building sites for local businesses?"
+msgstr "Esnafa site mi yapıyorsunuz?"
+
+msgid "Defter is made by kalitema, which also makes Turkish themes for barbers, hair and beauty salons, restaurants, clinics, estate agents, removal firms and more: each with live demos, WhatsApp buttons and KVKK cookie consent built in."
+msgstr "Defter'i kalitema yaptı. kalitema berber, kuaför ve güzellik salonu, restoran, klinik, emlak, nakliyat ve daha birçok sektör için Türkçe temalar da yapıyor: hepsinde canlı demo, WhatsApp düğmesi ve KVKK çerez onayı hazır."
+
+msgid "See the themes on kalitema.com"
+msgstr "Temaları kalitema.com'da görün"
+
+msgid "Ink blue"
+msgstr "Mürekkep mavisi"
+
+msgid "Emerald"
+msgstr "Zümrüt"
+
+msgid "Plum"
+msgstr "Mürdüm"
+
+msgid "Graphite"
+msgstr "Grafit"
+
+msgid "Defter settings"
+msgstr "Defter ayarları"
+
+msgid "Post details"
+msgstr "Yazı ayrıntıları"
+
+msgid "Ad slots"
+msgstr "Reklam alanları"
+
+msgid "Footer"
+msgstr "Altbilgi"
+
+msgid "Palette"
+msgstr "Palet"
+
+msgid "Default colour scheme"
+msgstr "Varsayılan renk modu"
+
+msgid "Follow the visitor's device"
+msgstr "Ziyaretçinin cihazına uy"
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Header"
+msgstr "Üst bölüm"
+
+msgid "Logo left, menu right"
+msgstr "Logo solda, menü sağda"
+
+msgid "Logo centred, menu below"
+msgstr "Logo ortada, menü altta"
+
+msgid "Post list"
+msgstr "Yazı listesi"
+
+msgid "List: image beside the text"
+msgstr "Liste: görsel yazının yanında"
+
+msgid "Grid: cards in two columns"
+msgstr "Izgara: iki sütun kart"
+
+msgid "Magazine: one large post, then a grid"
+msgstr "Dergi: önce büyük bir yazı, sonra ızgara"
+
+msgid "Sidebar"
+msgstr "Kenar çubuğu"
+
+msgid "Right"
+msgstr "Sağda"
+
+msgid "Left"
+msgstr "Solda"
+
+msgid "No sidebar"
+msgstr "Kenar çubuğu yok"
+
+msgid "Fonts"
+msgstr "Yazı tipleri"
+
+msgid "Plain: Open Sans everywhere"
+msgstr "Sade: her yerde Open Sans"
+
+msgid "Classic: serif headings (Source Serif)"
+msgstr "Klasik: tırnaklı başlıklar (Source Serif)"
+
+msgid "Ad between posts: after every"
+msgstr "Yazılar arası reklam: her"
+
+msgid "2 posts"
+msgstr "2 yazıda bir"
+
+msgid "3 posts"
+msgstr "3 yazıda bir"
+
+msgid "4 posts"
+msgstr "4 yazıda bir"
+
+msgid "6 posts"
+msgstr "6 yazıda bir"
+
+msgid "Custom accent colour"
+msgstr "Özel vurgu rengi"
+
+msgid "Overrides the palette. Very light or very dark colours are adjusted so links stay readable."
+msgstr "Paletin yerine geçer. Çok açık ya da çok koyu renkler, bağlantılar okunur kalsın diye otomatik ayarlanır."
+
+msgid "Show the light/dark switch in the header"
+msgstr "Üstte açık/koyu düğmesini göster"
+
+msgid "Keep the sidebar in view while scrolling"
+msgstr "Kaydırırken kenar çubuğunu görünür tut"
+
+msgid "Reading time"
+msgstr "Okuma süresi"
+
+msgid "Show \"Updated\" date when a post was edited later"
+msgstr "Yazı sonradan düzenlendiyse \"Güncellendi\" tarihini göster"
+
+msgid "Reading progress line"
+msgstr "Okuma ilerleme çizgisi"
+
+msgid "Author box"
+msgstr "Yazar kutusu"
+
+msgid "Related posts (same category)"
+msgstr "İlgili yazılar (aynı kategori)"
+
+msgid "Breadcrumbs (uses Rank Math or Yoast SEO when active)"
+msgstr "İçerik yolu (Rank Math ya da Yoast SEO etkinse onunkini kullanır)"
+
+msgid "Show a small \"Advertisement\" label above ads"
+msgstr "Reklamların üstünde küçük \"Reklam\" etiketi göster"
+
+msgid "Show the theme credit link"
+msgstr "Tema bağlantısını göster"
+
+msgid "None (collapses when empty)"
+msgstr "Yok (boşken kapanır)"
+
+msgid "90 px (banner)"
+msgstr "90 px (yatay)"
+
+msgid "250 px (rectangle)"
+msgstr "250 px (dikdörtgen)"
+
+msgid "280 px (large rectangle)"
+msgstr "280 px (büyük dikdörtgen)"
+
+msgid "600 px (tall sidebar)"
+msgstr "600 px (dikey kenar çubuğu)"
+
+msgid "Put ad code into the \"Ad:\" widget areas (Appearance > Widgets, Custom HTML widget). Reserve the height your ad usually has: the space is kept while the ad loads, so the text does not jump (better Core Web Vitals)."
+msgstr "Reklam kodunu \"Reklam:\" bileşen alanlarına koyun (Görünüm > Bileşenler, Özel HTML bileşeni). Reklamınızın genellikle kapladığı yüksekliği ayırın: reklam yüklenirken yer korunur, yazı kaymaz (daha iyi Core Web Vitals)."
+
+#. translators: %s: ad slot name
+msgid "Reserved height: %s"
+msgstr "Ayrılmış yükseklik: %s"
+
+msgid "Shown next to posts and archives."
+msgstr "Yazıların ve arşivlerin yanında görünür."
+
+#. translators: %d: footer column number
+msgid "Footer column %d"
+msgstr "Altbilgi sütunu %d"
+
+msgid "Ad: below header"
+msgstr "Reklam: üst bölümün altı"
+
+msgid "Full width, below the header on every page. Paste your ad code into a Custom HTML widget."
+msgstr "Tam genişlik, her sayfada üst bölümün altında. Reklam kodunu Özel HTML bileşenine yapıştırın."
+
+msgid "Ad: before post content"
+msgstr "Reklam: yazı başı"
+
+msgid "Between the featured image and the first paragraph of a post."
+msgstr "Öne çıkan görsel ile yazının ilk paragrafı arasında."
+
+msgid "Ad: after post content"
+msgstr "Reklam: yazı sonu"
+
+msgid "After the post text, before the author box."
+msgstr "Yazının bitiminde, yazar kutusundan önce."
+
+msgid "Ad: between posts in lists"
+msgstr "Reklam: liste arası"
+
+msgid "Inside the post list on the blog, category and search pages. Frequency is set in the Customizer."
+msgstr "Blog, kategori ve arama sayfalarındaki yazı listesinin içinde. Sıklık Özelleştir'den ayarlanır."
+
+msgid "Ad: sticky sidebar"
+msgstr "Reklam: yapışkan kenar çubuğu"
+
+msgid "At the bottom of the sidebar; stays in view while scrolling on wide screens."
+msgstr "Kenar çubuğunun en altında; geniş ekranlarda kaydırırken görünür kalır."
+
+msgid "Close menu"
+msgstr "Menüyü kapat"
+
+msgid "Switch to light mode"
+msgstr "Açık moda geç"
+
+#. translators: %s: date
+msgid "Updated %s"
+msgstr "Güncellendi: %s"
+
+#. translators: %d: minutes
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] "%d dk okuma"
+msgstr[1] "%d dk okuma"
+
+msgid "Breadcrumbs"
+msgstr "İçerik yolu"
+
+msgid "Home"
+msgstr "Ana sayfa"
+
+msgid "Advertisement"
+msgstr "Reklam"
+
+msgid "Posts"
+msgstr "Yazılar"
+
+#. translators: 1: current page, 2: total pages
+msgid "Page %1$d of %2$d"
+msgstr "Sayfa %1$d / %2$d"
+
+msgid "Previous page"
+msgstr "Önceki sayfa"
+
+msgid "Next page"
+msgstr "Sonraki sayfa"
+
+#. translators: 1: theme name with link, 2: WordPress link
+msgid "%1$s theme, powered by %2$s"
+msgstr "%1$s teması, %2$s ile çalışır"
+
+msgid "https://wordpress.org/"
+msgstr "https://tr.wordpress.org/"
+
+#. translators: %s: search query
+msgid "Search results for \"%s\""
+msgstr "\"%s\" için arama sonuçları"
+
+msgid "Pages:"
+msgstr "Sayfalar:"
+
+msgid "Search for:"
+msgstr "Ara:"
+
+msgid "Search posts"
+msgstr "Yazılarda ara"
+
+msgid "About the author"
+msgstr "Yazar hakkında"
+
+#. translators: %s: author name
+msgid "All posts by %s"
+msgstr "%s adlı yazarın bütün yazıları"
+
+msgid "Featured"
+msgstr "Öne çıkan"
+
+msgid "Nothing here yet"
+msgstr "Burada henüz bir şey yok"
+
+msgid "No posts match your search. Try fewer or different words."
+msgstr "Aramanıza uyan yazı yok. Daha az ya da farklı kelimelerle deneyin."
+
+#. translators: %s: link to the new post screen
+msgid "Write your first post: %s"
+msgstr "İlk yazınızı yazın: %s"
+
+msgid "New post"
+msgstr "Yeni yazı"
+
+msgid "This page has no posts. Search might help."
+msgstr "Bu sayfada yazı yok. Arama yardımcı olabilir."
+
+msgid "More to read"
+msgstr "Okumaya devam"
+
+msgid "Tags"
+msgstr "Etiketler"
+
+msgid "Previous post"
+msgstr "Önceki yazı"
+
+msgid "Next post"
+msgstr "Sonraki yazı"
+
+msgctxt "Color name"
+msgid "Ink"
+msgstr "Mürekkep"
+
+msgctxt "Color name"
+msgid "Muted"
+msgstr "Soluk"
+
+msgctxt "Color name"
+msgid "Paper"
+msgstr "Kâğıt"
+
+msgctxt "Color name"
+msgid "Rule"
+msgstr "Çizgi"
+
+msgctxt "Color name"
+msgid "Ink blue"
+msgstr "Mürekkep mavisi"
+
+msgctxt "Color name"
+msgid "Emerald"
+msgstr "Zümrüt"
+
+msgctxt "Color name"
+msgid "Plum"
+msgstr "Mürdüm"
+
+msgctxt "Color name"
+msgid "Margin red"
+msgstr "Kenar kırmızısı"
+
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Küçük"
+
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Orta"
+
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Büyük"
+
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr "Çok büyük"
+
+msgctxt "Font family name"
+msgid "Open Sans"
+msgstr "Open Sans"
+
+msgctxt "Font family name"
+msgid "Source Serif 4"
+msgstr "Source Serif 4"
+
+msgid "Notebook sheet"
+msgstr "Defter sayfası"
+
+msgid "Summary box"
+msgstr "Özet kutusu"
+
+msgid "A lined box with a heading and a short list: the key points of a post."
+msgstr "Başlık ve kısa listeden oluşan çizgili kutu: yazının ana noktaları."
+
+msgid "In short"
+msgstr "Kısaca"
+
+msgid "First key point"
+msgstr "Birinci ana nokta"
+
+msgid "Second key point"
+msgstr "İkinci ana nokta"
+
+msgid "Third key point"
+msgstr "Üçüncü ana nokta"
