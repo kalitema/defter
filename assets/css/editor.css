@@ -23,3 +23,40 @@ blockquote,
 	border-left: 3px solid #2148c0;
 	padding-left: 22px;
 }
+
+/* "Notebook sheet" group style: the same lined sheet as on the front end (light colours). */
+body {
+	--defter-surface: #ffffff;
+	--defter-rule: #e3e6eb;
+	--defter-margin: #dd6259;
+	--defter-line: 32px;
+}
+.is-style-defter-sheet {
+	--defter-margin-x: 24px;
+	background-color: var(--defter-surface);
+	background-image:
+		linear-gradient(to right, transparent 0, transparent var(--defter-margin-x), var(--defter-margin) var(--defter-margin-x), var(--defter-margin) calc(var(--defter-margin-x) + 1.5px), transparent calc(var(--defter-margin-x) + 1.5px)),
+		repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--defter-line) - 1px), var(--defter-rule) calc(var(--defter-line) - 1px), var(--defter-rule) var(--defter-line));
+	background-origin: padding-box, content-box;
+	border: 1px solid var(--defter-rule);
+	border-radius: 14px;
+	padding: var(--defter-line) 24px var(--defter-line) 44px !important;
+	line-height: var(--defter-line);
+}
+.is-style-defter-sheet > * {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+.is-style-defter-sheet h2,
+.is-style-defter-sheet h3,
+.is-style-defter-sheet h4 {
+	line-height: var(--defter-line);
+	font-size: 20px;
+}
+.is-style-defter-sheet ul,
+.is-style-defter-sheet ol {
+	padding-left: 1.2em;
+}
+.is-style-defter-sheet li + li {
+	margin-top: 0;
+}
